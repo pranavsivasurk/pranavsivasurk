@@ -21,5 +21,5 @@ Feel Free to explore and look at some of the projects I have developed and worke
 
 
 ## Contact Me
-[LinkedIn](https://linkedin.com/in/pranavsiva-sureshkumar-827a08418)
-[Resume](https://github.com/user-attachments/files/35590639/Siva_Sureshkumar_Resume.docx.pdf)
+### [LinkedIn](https://linkedin.com/in/pranavsiva-sureshkumar-827a08418)
+### [Resume](https://github.com/user-attachments/files/35590639/Siva_Sureshkumar_Resume.docx.pdf)
