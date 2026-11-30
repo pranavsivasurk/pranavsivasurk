@@ -20,6 +20,6 @@ Feel Free to explore and look at some of the projects I have developed and worke
 - A Java-based weather application that uses the Open-Mateo API to retrieve, compare, and visualize weather data for multiple cities. The application uses layered architecture, interfaces, and dependency injection to make the code easier to test and maintain in the future.
 
 
-## Contact Me
+## LinkedIn & Resume
 - [LinkedIn](https://linkedin.com/in/pranavsiva-sureshkumar-827a08418)
 - [Resume](https://github.com/user-attachments/files/35590639/Siva_Sureshkumar_Resume.docx.pdf)
